@@ -1,41 +1,41 @@
 class Moonstone < Formula
   desc "Reliable Lua environments, ready at a snap"
   homepage "https://moonstone.sh"
-  version "0.7.1"
+  version "0.12.0"
   revision 0
   
   if OS.mac? && Hardware::CPU.arm?
-      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.7.1/moon-v0.7.1-aarch64-macos.tar.gz"
-    sha256 "a46b7d207bdfe35f2f19d02b4c5c9b5ac3981e7a5f45920168f8d0ebf80348f7"
+      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.12.0/moon-v0.12.0-aarch64-macos.tar.gz"
+    sha256 "86e29ab6be6584dc2930d6b71096cbb30dae98064256a45f4b01e8e20ab847b1"
   end
 
   if OS.mac? && Hardware::CPU.intel?
-      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.7.1/moon-v0.7.1-x86_64-macos.tar.gz"
-    sha256 "fa763dbfa27ee91095e6489b33ad6eaf9d9fda886f4d98404b8a6be87af73f01"
+      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.12.0/moon-v0.12.0-x86_64-macos.tar.gz"
+    sha256 "4adf711546486f3626ae7ec77c2089493b7d5481aa6713c0c1e5a6530dd3abdd"
   end
 
   if OS.linux? && Hardware::CPU.arm?
-      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.7.1/moon-v0.7.1-aarch64-linux-gnu.tar.gz"
-    sha256 "d3287856a9be6903116c3a4591973b7605d4adfd32a682b023c4645b1f2da04d"
+      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.12.0/moon-v0.12.0-aarch64-linux-gnu.tar.gz"
+    sha256 "6624356907fac64005377b1d1e7817fd4a15bd05886ea402948a8477d3eb7fd3"
   end
 
   if OS.linux? && Hardware::CPU.intel?
-      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.7.1/moon-v0.7.1-x86_64-linux-gnu.tar.gz"
-    sha256 "c471dbb4cc2b3e457efceaa72c1b46075992a33cca104a7fed1c95a819113fb0"
+      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.12.0/moon-v0.12.0-x86_64-linux-gnu.tar.gz"
+    sha256 "6417a564c837e9175664a3549a3d69602ec06b3c6f743ec103125ca6bbf0eb9d"
   end
 
   if OS.linux? && Hardware::CPU.riscv64?
-      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.7.1/moon-v0.7.1-riscv64-linux-gnu.tar.gz"
-    sha256 "699459e1ab8a43e510979d236c868d4f8d6b7a4c0fcf88fbf14044f05857cb7f"
+      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.12.0/moon-v0.12.0-riscv64-linux-gnu.tar.gz"
+    sha256 "8a2ab0cd7fa3d6604a73821a6a887570a7a81b93567b49d2c5038188528f40a4"
   end
 
   if OS.respond_to?(:freebsd?) && OS.freebsd?
     if Hardware::CPU.arm?
-      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.7.1/moon-v0.7.1-aarch64-freebsd.tar.gz"
-      sha256 "e0d151fe41dad4a03a65c1fe99a1afc6fb7e8c583bb2e27e261e73494b7e8eba"
+      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.12.0/moon-v0.12.0-aarch64-freebsd.tar.gz"
+      sha256 "cdfa7aba75d52001d6bd42a73b3ec4b7e7bfd65fe1c5446d2b83d0eb91c2e8e7"
     else
-      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.7.1/moon-v0.7.1-x86_64-freebsd.tar.gz"
-      sha256 "2b540bb303e0ceb91ebfc2b99be52ce8990461c7220e83043ddc3f5418f5bf5a"
+      url "https://github.com/moonstone-sh/moonstone/releases/download/v0.12.0/moon-v0.12.0-x86_64-freebsd.tar.gz"
+      sha256 "ae9e3b3580a31d9f5c41dceee7c7ea8b0c2760a9c5ecbb5e04e7f72bf70c2d17"
     end
   end
 
